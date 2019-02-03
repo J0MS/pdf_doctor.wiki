@@ -1,6 +1,6 @@
 # Welcome to the PDF_Sorter wiki!
 
-## This page provides information about this tool.
+## This wiki provides information about this tool.
 
 
 ### Content:
